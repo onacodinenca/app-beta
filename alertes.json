@@ -1,14 +1,14 @@
 {
   "versio": 1,
-  "actualitzat": "2026-12-31T08:20:16.711Z",
+  "actualitzat": "2026-12-31T10:00:33.000Z",
   "avisos": [
     {
-      "id": "aemet:690803:VI:2026-12-31T06:00:00+01:00",
+      "id": "aemet:690803:VI:2026-12-31T10:00:00+01:00",
       "font": "AEMET",
       "nivell": "groc",
       "titol": "Avís groc per vent",
       "text": "Ratxes de vent de fins a 70 km/h.",
-      "inici": "2026-12-31T06:00:00+01:00",
+      "inici": "2026-12-31T10:00:00+01:00",
       "fi": "2026-12-31T17:59:59+01:00",
       "enllac": "https://www.aemet.es/ca/eltiempo/prediccion/avisos?w=hoy&l=690803"
     },
