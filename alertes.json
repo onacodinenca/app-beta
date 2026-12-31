@@ -1,6 +1,6 @@
 {
   "versio": 1,
-  "actualitzat": "2026-12-31T10:30:33.000Z",
+  "actualitzat": "2026-12-31T11:00:33.000Z",
   "avisos": [
     {
       "id": "aemet:690803:VI:2026-12-31T10:00:00+01:00",
@@ -31,6 +31,16 @@
       "inici": "2026-12-30T16:47:00.000Z",
       "fi": "",
       "enllac": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129863_ACTUALITZACIO--NOACTIVAT_VENTCAT_202612311115.pdf"
+    },
+    {
+      "id": "procicat:PROCICAT:prealerta:31/12/2026 11:38",
+      "font": "Protecció Civil",
+      "nivell": "prealerta",
+      "titol": "PROCICAT en prealerta",
+      "text": "PROCICAT. SMP Estat de la Mar 1 i 2/01 - Onatge",
+      "inici": "2026-12-31T10:38:00.000Z",
+      "fi": "",
+      "enllac": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129885_INICI--NOACTIVAT_PROCICAT_202612311147.pdf"
     }
   ]
 }
