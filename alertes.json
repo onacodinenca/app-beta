@@ -1,7 +1,17 @@
 {
   "versio": 1,
-  "actualitzat": "2027-01-01T10:30:33.000Z",
+  "actualitzat": "2027-01-01T10:45:33.000Z",
   "avisos": [
+    {
+      "id": "procicat:VENTCAT:alerta:01/01/2027 11:40",
+      "font": "Protecció Civil",
+      "nivell": "alerta",
+      "titol": "VENTCAT en alerta",
+      "text": "Pla Especial d'Emergències per Risc de Vent a Catalunya. SMP Vent 31/12",
+      "inici": "2027-01-01T10:40:00.000Z",
+      "fi": "",
+      "enllac": "https://interior.gencat.cat/ca/arees_dactuacio/proteccio_civil/"
+    },
     {
       "id": "aemet:690803:VI:2027-01-02T06:00:00+01:00",
       "font": "AEMET",
@@ -13,16 +23,6 @@
       "enllac": "https://www.aemet.es/ca/eltiempo/prediccion/avisos?w=hoy&l=690803"
     },
     {
-      "id": "procicat:VENTCAT:prealerta:30/12/2026 17:47",
-      "font": "Protecció Civil",
-      "nivell": "prealerta",
-      "titol": "VENTCAT en prealerta",
-      "text": "Pla Especial d'Emergències per Risc de Vent a Catalunya. SMP Vent 31/12",
-      "inici": "2026-12-30T16:47:00.000Z",
-      "fi": "",
-      "enllac": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129863_ACTUALITZACIO--NOACTIVAT_VENTCAT_202612311115.pdf"
-    },
-    {
       "id": "procicat:PROCICAT:prealerta:31/12/2026 11:38",
       "font": "Protecció Civil",
       "nivell": "prealerta",
@@ -30,7 +30,7 @@
       "text": "PROCICAT. SMP Estat de la Mar 1 i 2/01 - Onatge",
       "inici": "2026-12-31T10:38:00.000Z",
       "fi": "",
-      "enllac": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129885_INICI--NOACTIVAT_PROCICAT_202612311147.pdf"
+      "enllac": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129885_ACTUALITZACIO--NOACTIVAT_PROCICAT_202701011135.pdf"
     }
   ]
 }
