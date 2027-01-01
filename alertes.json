@@ -1,6 +1,6 @@
 {
   "versio": 1,
-  "actualitzat": "2027-01-01T10:45:33.000Z",
+  "actualitzat": "2027-01-01T11:00:33.000Z",
   "avisos": [
     {
       "id": "procicat:VENTCAT:alerta:01/01/2027 11:40",
@@ -10,7 +10,7 @@
       "text": "Pla Especial d'Emergències per Risc de Vent a Catalunya. SMP Vent 31/12",
       "inici": "2027-01-01T10:40:00.000Z",
       "fi": "",
-      "enllac": "https://interior.gencat.cat/ca/arees_dactuacio/proteccio_civil/"
+      "enllac": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129863_ACTUALITZACIO--ACTIVAT_VENTCAT_202701011145.pdf"
     },
     {
       "id": "aemet:690803:VI:2027-01-02T06:00:00+01:00",
@@ -31,6 +31,16 @@
       "inici": "2026-12-31T10:38:00.000Z",
       "fi": "",
       "enllac": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129885_ACTUALITZACIO--NOACTIVAT_PROCICAT_202701011135.pdf"
+    },
+    {
+      "id": "procicat:AEROCAT:prealerta:01/01/2027 11:42",
+      "font": "Protecció Civil",
+      "nivell": "prealerta",
+      "titol": "AEROCAT en prealerta",
+      "text": "AEROCAT. Avió privat amb foc tren aterratge - Aeroport de Barcelona",
+      "inici": "2027-01-01T10:42:00.000Z",
+      "fi": "",
+      "enllac": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129908_INICI--NOACTIVAT_AEROCAT_202701011158.pdf"
     }
   ]
 }
