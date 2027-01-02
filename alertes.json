@@ -1,6 +1,6 @@
 {
   "versio": 1,
-  "actualitzat": "2027-01-01T17:45:33.000Z",
+  "actualitzat": "2027-01-02T10:45:33.000Z",
   "avisos": [
     {
       "id": "procicat:VENTCAT:alerta:01/01/2027 11:40",
@@ -10,15 +10,15 @@
       "text": "Pla Especial d'Emergències per Risc de Vent a Catalunya. SMP Vent 31/12",
       "inici": "2027-01-01T10:40:00.000Z",
       "fi": "",
-      "enllac": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129863_ACTUALITZACIO--ACTIVAT_VENTCAT_202701011145.pdf"
+      "enllac": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129863_ACTUALITZACIO--ACTIVAT_VENTCAT_202701021057.pdf"
     },
     {
-      "id": "aemet:690803:VI:2027-01-02T00:00:00+01:00",
+      "id": "aemet:690803:VI:2027-01-02T11:00:00+01:00",
       "font": "AEMET",
       "nivell": "groc",
       "titol": "Avís groc per vent",
       "text": "Ratxes de vent de fins a 70 km/h.",
-      "inici": "2027-01-02T00:00:00+01:00",
+      "inici": "2027-01-02T11:00:00+01:00",
       "fi": "2027-01-02T17:59:59+01:00",
       "enllac": "https://www.aemet.es/ca/eltiempo/prediccion/avisos?w=hoy&l=690803"
     },
@@ -30,7 +30,7 @@
       "text": "PROCICAT. SMP Estat de la Mar 1 i 2/01 - Onatge",
       "inici": "2026-12-31T10:38:00.000Z",
       "fi": "",
-      "enllac": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129885_ACTUALITZACIO--NOACTIVAT_PROCICAT_202701011135.pdf"
+      "enllac": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129885_ACTUALITZACIO--NOACTIVAT_PROCICAT_202701021128.pdf"
     }
   ]
 }
